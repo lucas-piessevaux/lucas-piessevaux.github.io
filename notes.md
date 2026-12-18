@@ -8,6 +8,10 @@ layout: default
 
 #### Here are some notes I've written down that might be useful.
 
+- **W-modules for dummies.**
+
+  Extended notes for a talk on Section 1.2 of [Lahoti--Manam's paper](https://arxiv.org/pdf/2510.09582) in [this seminar](https://wgabrielong.github.io/academic-writing/seminars/ring-stacks/main.pdf).
+
 - **Motivic spectra Oberseminar.**
 
   These are notes from an Obserminar in Regensburg taught by Marc Hoyois on the topic of motivic spectra (in the sense of Annala—Iwasa and Annala—Hoyois—Iwasa). Mistakes and typos are due to me, some sections and arguments are incomplete. [pdf](./Motivic_Spectra_notes.pdf)
