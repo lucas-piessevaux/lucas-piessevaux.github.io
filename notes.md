@@ -10,7 +10,7 @@ layout: default
 
 - **W-modules for dummies.**
 
-  Extended notes for a talk on Section 1.2 of [Lahoti--Manam's paper](https://arxiv.org/pdf/2510.09582) in [this seminar](https://wgabrielong.github.io/academic-writing/seminars/ring-stacks/main.pdf).
+  Extended [notes](.W_module_schemes.pdf) for a talk on Section 1.2 of [Lahoti--Manam's paper](https://arxiv.org/pdf/2510.09582) in [this seminar](https://wgabrielong.github.io/academic-writing/seminars/ring-stacks/main.pdf).
 
 - **Motivic spectra Oberseminar.**
 
